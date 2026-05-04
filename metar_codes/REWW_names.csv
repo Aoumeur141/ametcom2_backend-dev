@@ -1,0 +1,25 @@
+name,notation
+
+"Précipitations se congelant bruine",REFZDZ
+"Précipitations se congelant pluie",REFZRA
+"Précipitations modérées ou forte bruine",REDZ
+"Précipitations modérées ou forte pluie",RERA
+"Précipitations modérées ou forte neige",RESN
+"Précipitations modérées ou forte pluie et neige mêlée",RERASN
+"Précipitations modérées ou forte neige en grain",RESG
+"Précipitations modérées ou forte granules de glace",REPL
+"Averse de pluie",RESHRA
+"Averse de neige",RESHSN
+"Averse de grêle",RESHGR
+"Averse de neige roulé",RESHGS
+"Chasse-neige élevée modérée ou forte",REBLSN
+"Tempête de sable",RESS
+"Tempête de poussière",REDS
+"Orage",RETS
+"Phénomène",RETSRA
+"Phénomène",RETSSN
+"Phénomène",RESHGRRA
+"Phénomène",RETSGR
+"Phénomène",RETSGS
+"Trombe (terrestre ou marine)",REFC
+"Cendres volcaniques",REVA

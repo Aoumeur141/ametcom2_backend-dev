@@ -1,0 +1,4 @@
+*.pyc
+media/*.xml
+media/*.csv
+*log

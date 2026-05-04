@@ -1,0 +1,800 @@
+name,notation
+
+"Heavy duststorm",+DS
+
+"Heavy precipitation of drizzle",+DZ
+
+"Heavy precipitation of drizzle and ice pellets",+DZPL
+
+"Heavy precipitation of drizzle, ice pellets and rain",+DZPLRA
+
+"Heavy precipitation of drizzle and rain",+DZRA
+
+"Heavy precipitation of drizzle, rain and ice pellets",+DZRAPL
+
+"Heavy precipitation of drizzle, rain and snow grains",+DZRASG
+
+"Heavy precipitation of drizzle, rain and snow",+DZRASN
+
+"Heavy precipitation of drizzle and snow grains",+DZSG
+
+"Heavy precipitation of drizzle, snow grains and rain",+DZSGRA
+
+"Heavy precipitation of drizzle and snow",+DZSN
+
+"Heavy precipitation of drizzle, snow and rain",+DZSNRA
+
+"Well-developed funnel cloud(s) (tornado or waterspout)",+FC
+
+"Heavy precipitation of freezing drizzle",+FZDZ
+
+"Heavy precipitation of freezing drizzle and rain",+FZDZRA
+
+"Heavy precipitation of freezng rain",+FZRA
+
+"Heavy precipitation of freezing rain and drizzle",+FZRADZ
+
+"Heavy unidentified freezing precipitation",+FZ
+
+"Heavy precipitation of ice pellets",+PL
+
+"Heavy precipitation of ice pellets and drizzle",+PLDZ
+
+"Heavy precipitation of ice pellets, drizzle and rain",+PLDZRA
+
+"Heavy precipitation of ice pellets and rain",+PLRA
+
+"Heavy precipitation of ice pellets, rain and drizzle",+PLRADZ
+
+"Heavy precipitation of ice pellets, rain and snow",+PLRASN
+
+"Heavy precipitation of ice pellets and snow grains",+PLSG
+
+"Heavy precipitation of ice pellets, snow grains and snow",+PLSGSN
+
+"Heavy precipitation of ice pellets and snow",+PLSN
+
+"Heavy precipitation of ice pellets, snow and rain",+PLSNRA
+
+"Heavy precipitation of ice pellets, snow and snow grains",+PLSNSG
+
+"Heavy precipitation of rain",+RA
+
+"Heavy precipitation of rain and drizzle",+RADZ
+
+"Heavy precipitation of rain, drizzle and ice pellets",+RADZPL
+
+"Heavy precipitation of rain, drizzle and snow grains",+RADZSG
+
+"Heavy precipitation of rain, drizzle and snow",+RADZSN
+
+"Heavy precipitation of rain and ice pellets",+RAPL
+
+"Heavy precipitation of rain, ice pellets and drizzle",+RAPLDZ
+
+"Heavy precipitation of rain, ice pellets and snow",+RAPLSN
+
+"Heavy precipitation of rain and snow grains",+RASG
+
+"Heavy precipitation of rain, snow grains and drizzle",+RASGDZ
+
+"Heavy precipitation of rain, snow grains and snow",+RASGSN
+
+"Heavy precipitation of rain and snow",+RASN
+
+"Heavy precipitation of rain, snow and drizzle",+RASNDZ
+
+"Heavy precipitation of rain, snow and ice pellets",+RASNPL
+
+"Heavy precipitation of rain, snow and snow grains",+RASNSG
+
+"Heavy precipitation of snow grains",+SG
+
+"Heavy precipitation of snow grains and drizzle",+SGDZ
+
+"Heavy precipitation of snow grains, drizzle and rain",+SGDZRA
+
+"Heavy precipitation of snow grains and ice pellets",+SGPL
+
+"Heavy precipitation of snow grains, ice pellets and snow",+SGPLSN
+
+"Heavy precipitation of snow grains and rain",+SGRA
+
+"Heavy precipitation of snow grains, rain and drizzle",+SGRADZ
+
+"Heavy precipitation of snow grains, rain and snow",+SGRASN
+
+"Heavy precipitation of snow grains and snow",+SGSN
+
+"Heavy precipitation of snow grains, snow and ice pellets",+SGSNPL
+
+"Heavy precipitation of snow grains, snow and rain",+SGSNRA
+
+"Heavy showery precipitation of hail",+SHGR
+
+"Heavy showery precipitation of hail and rain",+SHGRRA
+
+"Heavy showery precipitation of hail, rain and snow",+SHGRRASN
+
+"Heavy showery precipitation of hail and snow",+SHGRSN
+
+"Heavy showery precipitation of hail, snow and rain",+SHGRSNRA
+
+"Heavy showery precipitation of snow pellets/small hail",+SHGS
+
+"Heavy showery precipitation of snow pellets/small hail and rain",+SHGSRA
+
+"Heavy showery precipitation of snow pellets/small hail, rain and snow",+SHGSRASN
+
+"Heavy showery precipitation of snow pellets/small hail and snow",+SHGSSN
+
+"Heavy showery precipitation of snow pellets/small hail, snow and rain",+SHGSSNRA
+
+"Heavy showery precipitation of rain",+SHRA
+
+"Heavy showery precipitation of rain and hail",+SHRAGR
+
+"Heavy showery precipitation of rain, hail and snow",+SHRAGRSN
+
+"Heavy showery precipitation of rain and snow pellets/small hail",+SHRAGS
+
+"Heavy showery precipitation of rain, snow pellets/small hail and snow",+SHRAGSSN
+
+"Heavy showery precipitation of rain and snow",+SHRASN
+
+"Heavy showery precipitation of rain, snow and hail",+SHRASNGR
+
+"Heavy showery precipitation of rain, snow and snow pellets/small hail",+SHRASNGS
+
+"Heavy showery precipitation of snow",+SHSN
+
+"Heavy showery precipitation of snow and hail",+SHSNGR
+
+"Heavy showery precipitation of snow, hail and rain",+SHSNGRRA
+
+"Heavy showery precipitation of snow and snow pellets/small hail",+SHSNGS
+
+"Heavy showery precipitation of snow, snow pellets/small hail and rain",+SHSNGSRA
+
+"Heavy showery precipitation of snow and rain",+SHSNRA
+
+"Heavy showery precipitation of snow, rain and hail",+SHSNRAGR
+
+"Heavy showery precipitation of snow, rain and snow pellets/small hail",+SHSNRAGS
+
+"Heavy unidentified showery precipitation",+SH
+
+"Heavy precipitation of snow",+SN
+
+"Heavy precipitation of snow and drizzle",+SNDZ
+
+"Heavy precipitation of snow, drizzle and rain",+SNDZRA
+
+"Heavy precipitation of snow and ice pellets",+SNPL
+
+"Heavy precipitation of snow, ice pellets and rain",+SNPLRA
+
+"Heavy precipitation of snow, ice pellets and snow grains",+SNPLSG
+
+"Heavy precipitation of snow and rain",+SNRA
+
+"Heavy precipitation of snow, rain and drizzle",+SNRADZ
+
+"Heavy precipitation of snow, rain and ice pellets",+SNRAPL
+
+"Heavy precipitation of snow, rain and snow grains",+SNRASG
+
+"Heavy precipitation of snow and snow grains",+SNSG
+
+"Heavy precipitation of snow, snow grains and ice pellets",+SNSGPL
+
+"Heavy precipitation of snow, snow grains and rain",+SNSGRA
+
+"Heavy sandstorm",+SS
+
+"Thunderstorm with heavy precipitation of hail",+TSGR
+
+"Thunderstorm with heavy precipitation of hail and rain",+TSGRRA
+
+"Thunderstorm with heavy precipitation of hail, rain and snow",+TSGRRASN
+
+"Thunderstorm with heavy precipitation of hail and snow",+TSGRSN
+
+"Thunderstorm with heavy precipitation of hail, snow and rain",+TSGRSNRA
+
+"Thunderstorm with heavy precipitation of snow pellets/small hail",+TSGS
+
+"Thunderstorm with heavy precipitation of snow pellets/small hail and rain",+TSGSRA
+
+"Thunderstorm with heavy precipitation of snow pellets/small hail, rain and snow",+TSGSRASN
+
+"Thunderstorm with heavy precipitation of snow pellets/small hail and snow",+TSGSSN
+
+"Thunderstorm with heavy precipitation of snow pellets/small hail, snow and rain",+TSGSSNRA
+
+"Thunderstorm with heavy precipitation of rain",+TSRA
+
+"Thunderstorm with heavy precipitation of rain and hail",+TSRAGR
+
+"Thunderstorm with heavy precipitation of rain, hail and snow",+TSRAGRSN
+
+"Thunderstorm with heavy precipitation of rain and snow pellets/small hail",+TSRAGS
+
+"Thunderstorm with heavy precipitation of rain, snow pellets/small hail and snow",+TSRAGSSN
+
+"Thunderstorm with heavy precipitation of rain and snow",+TSRASN
+
+"Thunderstorm with heavy precipitation of rain, snow and hail",+TSRASNGR
+
+"Thunderstorm with heavy precipitation of rain, snow and snow pellets/small hail",+TSRASNGS
+
+"Thunderstorm with heavy precipitation of snow",+TSSN
+
+"Thunderstorm with heavy precipitation of snow and hail",+TSSNGR
+
+"Thunderstorm with heavy precipitation of snow, hail and rain",+TSSNGRRA
+
+"Thunderstorm with heavy precipitation of snow and snow pellets/small hail",+TSSNGS
+
+"Thunderstorm with heavy precipitation of snow, snow pellets/small hail and rain",+TSSNGSRA
+
+"Thunderstorm with heavy precipitation of snow and rain",+TSSNRA
+
+"Thunderstorm with heavy precipitation of snow, rain and hail",+TSSNRAGR
+
+"Thunderstorm with heavy precipitation of snow, rain and snow pellets/small hail",+TSSNRAGS
+
+"Thunderstorm with heavy precipitation of unidentified precipitation",+TS
+
+"Light duststorm",-DS
+
+"Light precipitation of drizzle",-DZ
+
+"Light precipitation of drizzle and ice pellets",-DZPL
+
+"Light precipitation of drizzle, ice pellets and rain",-DZPLRA
+
+"Light precipitation of drizzle and rain",-DZRA
+
+"Light precipitation of drizzle, rain and ice pellets",-DZRAPL
+
+"Light precipitation of drizzle, rain and snow grains",-DZRASG
+
+"Light precipitation of drizzle, rain and snow",-DZRASN
+
+"Light precipitation of drizzle and snow grains",-DZSG
+
+"Light precipitation of drizzle, snow grains and rain",-DZSGRA
+
+"Light precipitation of drizzle and snow",-DZSN
+
+"Light precipitation of drizzle, snow and rain",-DZSNRA
+
+"Light precipitation of freezing drizzle",-FZDZ
+
+"Light precipitation of freezing drizzle and rain",-FZDZRA
+
+"Light precipitation of freezng rain",-FZRA
+
+"Light precipitation of freezing rain and drizzle",-FZRADZ
+
+"Light unidentified freezing precipitation",-FZ
+
+"Light precipitation of ice pellets",-PL
+
+"Light precipitation of ice pellets and drizzle",-PLDZ
+
+"Light precipitation of ice pellets, drizzle and rain",-PLDZRA
+
+"Light precipitation of ice pellets and rain",-PLRA
+
+"Light precipitation of ice pellets, rain and drizzle",-PLRADZ
+
+"Light precipitation of ice pellets, rain and snow",-PLRASN
+
+"Light precipitation of ice pellets and snow grains",-PLSG
+
+"Light precipitation of ice pellets, snow grains and snow",-PLSGSN
+
+"Light precipitation of ice pellets and snow",-PLSN
+
+"Light precipitation of ice pellets, snow and rain",-PLSNRA
+
+"Light precipitation of ice pellets, snow and snow grains",-PLSNSG
+
+"Light precipitation of rain",-RA
+
+"Light precipitation of rain and drizzle",-RADZ
+
+"Light precipitation of rain, drizzle and ice pellets",-RADZPL
+
+"Light precipitation of rain, drizzle and snow grains",-RADZSG
+
+"Light precipitation of rain, drizzle and snow",-RADZSN
+
+"Light precipitation of rain and ice pellets",-RAPL
+
+"Light precipitation of rain, ice pellets and drizzle",-RAPLDZ
+
+"Light precipitation of rain, ice pellets and snow",-RAPLSN
+
+"Light precipitation of rain and snow grains",-RASG
+
+"Light precipitation of rain, snow grains and drizzle",-RASGDZ
+
+"Light precipitation of rain, snow grains and snow",-RASGSN
+
+"Light precipitation of rain and snow",-RASN
+
+"Light precipitation of rain, snow and drizzle",-RASNDZ
+
+"Light precipitation of rain, snow and ice pellets",-RASNPL
+
+"Light precipitation of rain, snow and snow grains",-RASNSG
+
+"Light precipitation of snow grains",-SG
+
+"Light precipitation of snow grains and drizzle",-SGDZ
+
+"Light precipitation of snow grains, drizzle and rain",-SGDZRA
+
+"Light precipitation of snow grains and ice pellets",-SGPL
+
+"Light precipitation of snow grains, ice pellets and snow",-SGPLSN
+
+"Light precipitation of snow grains and rain",-SGRA
+
+"Light precipitation of snow grains, rain and drizzle",-SGRADZ
+
+"Light precipitation of snow grains, rain and snow",-SGRASN
+
+"Light precipitation of snow grains and snow",-SGSN
+
+"Light precipitation of snow grains, snow and ice pellets",-SGSNPL
+
+"Light precipitation of snow grains, snow and rain",-SGSNRA
+
+"Light showery precipitation of hail",-SHGR
+
+"Light showery precipitation of hail and rain",-SHGRRA
+
+"Light showery precipitation of hail, rain and snow",-SHGRRASN
+
+"Light showery precipitation of hail and snow",-SHGRSN
+
+"Light showery precipitation of hail, snow and rain",-SHGRSNRA
+
+"Light showery precipitation of snow pellets/small hail",-SHGS
+
+"Light showery precipitation of snow pellets/small hail and rain",-SHGSRA
+
+"Light showery precipitation of snow pellets/small hail, rain and snow",-SHGSRASN
+
+"Light showery precipitation of snow pellets/small hail and snow",-SHGSSN
+
+"Light showery precipitation of snow pellets/small hail, snow and rain",-SHGSSNRA
+
+"Light showery precipitation of rain",-SHRA
+
+"Light showery precipitation of rain and hail",-SHRAGR
+
+"Light showery precipitation of rain, hail and snow",-SHRAGRSN
+
+"Light showery precipitation of rain and snow pellets/small hail",-SHRAGS
+
+"Light showery precipitation of rain, snow pellets/small hail and snow",-SHRAGSSN
+
+"Light showery precipitation of rain and snow",-SHRASN
+
+"Light showery precipitation of rain, snow and hail",-SHRASNGR
+
+"Light showery precipitation of rain, snow and snow pellets/small hail",-SHRASNGS
+
+"Light showery precipitation of snow",-SHSN
+
+"Light showery precipitation of snow and hail",-SHSNGR
+
+"Light showery precipitation of snow, hail and rain",-SHSNGRRA
+
+"Light showery precipitation of snow and snow pellets/small hail",-SHSNGS
+
+"Light showery precipitation of snow, snow pellets/small hail and rain",-SHSNGSRA
+
+"Light showery precipitation of snow and rain",-SHSNRA
+
+"Light showery precipitation of snow, rain and hail",-SHSNRAGR
+
+"Light showery precipitation of snow, rain and snow pellets/small hail",-SHSNRAGS
+
+"Light unidentified showery precipitation",-SH
+
+"Light precipitation of snow",-SN
+
+"Light precipitation of snow and drizzle",-SNDZ
+
+"Light precipitation of snow, drizzle and rain",-SNDZRA
+
+"Light precipitation of snow and ice pellets",-SNPL
+
+"Light precipitation of snow, ice pellets and rain",-SNPLRA
+
+"Light precipitation of snow, ice pellets and snow grains",-SNPLSG
+
+"Light precipitation of snow and rain",-SNRA
+
+"Light precipitation of snow, rain and drizzle",-SNRADZ
+
+"Light precipitation of snow, rain and ice pellets",-SNRAPL
+
+"Light precipitation of snow, rain and snow grains",-SNRASG
+
+"Light precipitation of snow and snow grains",-SNSG
+
+"Light precipitation of snow, snow grains and ice pellets",-SNSGPL
+
+"Light precipitation of snow, snow grains and rain",-SNSGRA
+
+"Light sandstorm",-SS
+
+"Thunderstorm with light precipitation of hail",-TSGR
+
+"Thunderstorm with light precipitation of hail and rain",-TSGRRA
+
+"Thunderstorm with light precipitation of hail, rain and snow",-TSGRRASN
+
+"Thunderstorm with light precipitation of hail and snow",-TSGRSN
+
+"Thunderstorm with light precipitation of hail, snow and rain",-TSGRSNRA
+
+"Thunderstorm with light precipitation of snow pellets/small hail",-TSGS
+
+"Thunderstorm with light precipitation of snow pellets/small hail and rain",-TSGSRA
+
+"Thunderstorm with light precipitation of snow pellets/small hail, rain and snow",-TSGSRASN
+
+"Thunderstorm with light precipitation of snow pellets/small hail and snow",-TSGSSN
+
+"Thunderstorm with light precipitation of snow pellets/small hail, snow and rain",-TSGSSNRA
+
+"Thunderstorm with light precipitation of rain",-TSRA
+
+"Thunderstorm with light precipitation of rain and hail",-TSRAGR
+
+"Thunderstorm with light precipitation of rain, hail and snow",-TSRAGRSN
+
+"Thunderstorm with light precipitation of rain and snow pellets/small hail",-TSRAGS
+
+"Thunderstorm with light precipitation of rain, snow pellets/small hail and snow",-TSRAGSSN
+
+"Thunderstorm with light precipitation of rain and snow",-TSRASN
+
+"Thunderstorm with light precipitation of rain, snow and hail",-TSRASNGR
+
+"Thunderstorm with light precipitation of rain, snow and snow pellets/small hail",-TSRASNGS
+
+"Thunderstorm with light precipitation of snow",-TSSN
+
+"Thunderstorm with light precipitation of snow and hail",-TSSNGR
+
+"Thunderstorm with light precipitation of snow, hail and rain",-TSSNGRRA
+
+"Thunderstorm with light precipitation of snow and snow pellets/small hail",-TSSNGS
+
+"Thunderstorm with light precipitation of snow, snow pellets/small hail and rain",-TSSNGSRA
+
+"Thunderstorm with light precipitation of snow and rain",-TSSNRA
+
+"Thunderstorm with light precipitation of snow, rain and hail",-TSSNRAGR
+
+"Thunderstorm with light precipitation of snow, rain and snow pellets/small hail",-TSSNRAGS
+
+"Thunderstorm with light unidentified precipitation",-TS
+
+"Patches of fog",BCFG
+
+"Blowing dust",BLDU
+
+"Blowing sand",BLSA
+
+"Blowing snow",BLSN
+
+"Mist",BR
+
+"Low drifting dust",DRDU
+
+"Low drifting sand",DRSA
+
+"Low drifting snow",DRSN
+
+"Duststorm",DS
+
+"Dust",DU
+
+"Precipitation of drizzle",DZ
+
+"Precipitation of drizzle and ice pellets",DZPL
+
+"Precipitation of drizzle, ice pellets and rain",DZPLRA
+
+"Precipitation of drizzle and rain",DZRA
+
+"Precipitation of drizzle, rain and ice pellets",DZRAPL
+
+"Precipitation of drizzle, rain and snow grains",DZRASG
+
+"Precipitation of drizzle, rain and snow",DZRASN
+
+"Precipitation of drizzle and snow grains",DZSG
+
+"Precipitation of drizzle, snow grains and rain",DZSGRA
+
+"Precipitation of drizzle and snow",DZSN
+
+"Precipitation of drizzle, snow and rain",DZSNRA
+
+"Funnel cloud(s) (tornado or water-spout)",FC
+
+"Fog",FG
+
+"Smoke",FU
+
+"Precipitation of freezing drizzle",FZDZ
+
+"Precipitation of freezing drizzle and rain",FZDZRA
+
+"Freezing fog",FZFG
+
+"Precipitation of freezng rain",FZRA
+
+"Precipitation of freezing rain and drizzle",FZRADZ
+
+"Unidentified freezing precipitation",FZ
+
+"Haze",HZ
+
+"Shallow fog",MIFG
+
+"Precipitation of ice pellets",PL
+
+"Precipitation of ice pellets and drizzle",PLDZ
+
+"Precipitation of ice pellets, drizzle and rain",PLDZRA
+
+"Precipitation of ice pellets and rain",PLRA
+
+"Precipitation of ice pellets, rain and drizzle",PLRADZ
+
+"Precipitation of ice pellets, rain and snow",PLRASN
+
+"Precipitation of ice pellets and snow grains",PLSG
+
+"Precipitation of ice pellets, snow grains and snow",PLSGSN
+
+"Precipitation of ice pellets and snow",PLSN
+
+"Precipitation of ice pellets, snow and rain",PLSNRA
+
+"Precipitation of ice pellets, snow and snow grains",PLSNSG
+
+"Dust/sand whirls (dust devils)",PO
+
+"Partial fog (covering part of the aerodrome)",PRFG
+
+"Precipitation of rain",RA
+
+"Precipitation of rain and drizzle",RADZ
+
+"Precipitation of rain, drizzle and ice pellets",RADZPL
+
+"Precipitation of rain, drizzle and snow grains",RADZSG
+
+"Precipitation of rain, drizzle and snow",RADZSN
+
+"Precipitation of rain and ice pellets",RAPL
+
+"Precipitation of rain, ice pellets and drizzle",RAPLDZ
+
+"Precipitation of rain, ice pellets and snow",RAPLSN
+
+"Precipitation of rain and snow grains",RASG
+
+"Precipitation of rain, snow grains and drizzle",RASGDZ
+
+"Precipitation of rain, snow grains and snow",RASGSN
+
+"Precipitation of rain and snow",RASN
+
+"Precipitation of rain, snow and drizzle",RASNDZ
+
+"Precipitation of rain, snow and ice pellets",RASNPL
+
+"Precipitation of rain, snow and snow grains",RASNSG
+
+"Sand",SA
+
+"Precipitation of snow grains",SG
+
+"Precipitation of snow grains and drizzle",SGDZ
+
+"Precipitation of snow grains, drizzle and rain",SGDZRA
+
+"Precipitation of snow grains and ice pellets",SGPL
+
+"Precipitation of snow grains, ice pellets and snow",SGPLSN
+
+"Precipitation of snow grains and rain",SGRA
+
+"Precipitation of snow grains, rain and drizzle",SGRADZ
+
+"Precipitation of snow grains, rain and snow",SGRASN
+
+"Precipitation of snow grains and snow",SGSN
+
+"Precipitation of snow grains, snow and ice pellets",SGSNPL
+
+"Precipitation of snow grains, snow and rain",SGSNRA
+
+"Showery precipitation of hail",SHGR
+
+"Showery precipitation of hail and rain",SHGRRA
+
+"Showery precipitation of hail, rain and snow",SHGRRASN
+
+"Showery precipitation of hail and snow",SHGRSN
+
+"Showery precipitation of hail, snow and rain",SHGRSNRA
+
+"Showery precipitation of snow pellets/small hail",SHGS
+
+"Showery precipitation of snow pellets/small hail and rain",SHGSRA
+
+"Showery precipitation of snow pellets/small hail, rain and snow",SHGSRASN
+
+"Showery precipitation of snow pellets/small hail and snow",SHGSSN
+
+"Showery precipitation of snow pellets/small hail, snow and rain",SHGSSNRA
+
+"Showery precipitation of rain",SHRA
+
+"Showery precipitation of rain and hail",SHRAGR
+
+"Showery precipitation of rain, hail and snow",SHRAGRSN
+
+"Showery precipitation of rain and snow pellets/small hail",SHRAGS
+
+"Showery precipitation of rain, snow pellets/small hail and snow",SHRAGSSN
+
+"Showery precipitation of rain and snow",SHRASN
+
+"Showery precipitation of rain, snow and hail",SHRASNGR
+
+"Showery precipitation of rain, snow and snow pellets/small hail",SHRASNGS
+
+"Showery precipitation of snow",SHSN
+
+"Showery precipitation of snow and hail",SHSNGR
+
+"Showery precipitation of snow, hail and rain",SHSNGRRA
+
+"Showery precipitation of snow and snow pellets/small hail",SHSNGS
+
+"Showery precipitation of snow, snow pellets/small hail and rain",SHSNGSRA
+
+"Showery precipitation of snow and rain",SHSNRA
+
+"Showery precipitation of snow, rain and hail",SHSNRAGR
+
+"Showery precipitation of snow, rain and snow pellets/small hail",SHSNRAGS
+
+"Unidentified showery precipitation",SH
+
+"Precipitation of snow",SN
+
+"Precipitation of snow and drizzle",SNDZ
+
+"Precipitation of snow, drizzle and rain",SNDZRA
+
+"Precipitation of snow and ice pellets",SNPL
+
+"Precipitation of snow, ice pellets and rain",SNPLRA
+
+"Precipitation of snow, ice pellets and snow grains",SNPLSG
+
+"Precipitation of snow and rain",SNRA
+
+"Precipitation of snow, rain and drizzle",SNRADZ
+
+"Precipitation of snow, rain and ice pellets",SNRAPL
+
+"Precipitation of snow, rain and snow grains",SNRASG
+
+"Precipitation of snow and snow grains",SNSG
+
+"Precipitation of snow, snow grains and ice pellets",SNSGPL
+
+"Precipitation of snow, snow grains and rain",SNSGRA
+
+"Squalls",SQ
+
+"Sandstorm",SS
+
+"Thunderstorm",TS
+
+"Thunderstorm with precipitation of hail",TSGR
+
+"Thunderstorm with precipitation of hail and rain",TSGRRA
+
+"Thunderstorm with precipitation of hail, rain and snow",TSGRRASN
+
+"Thunderstorm with precipitation of hail and snow",TSGRSN
+
+"Thunderstorm with precipitation of hail, snow and rain",TSGRSNRA
+
+"Thunderstorm with precipitation of snow pellets/small hail",TSGS
+
+"Thunderstorm with precipitation of snow pellets/small hail and rain",TSGSRA
+
+"Thunderstorm with precipitation of snow pellets/small hail, rain and snow",TSGSRASN
+
+"Thunderstorm with precipitation of snow pellets/small hail and snow",TSGSSN
+
+"Thunderstorm with precipitation of snow pellets/small hail, snow and rain",TSGSSNRA
+
+"Thunderstorm with precipitation of rain",TSRA
+
+"Thunderstorm with precipitation of rain and hail",TSRAGR
+
+"Thunderstorm with precipitation of rain, hail and snow",TSRAGRSN
+
+"Thunderstorm with precipitation of rain and snow pellets/small hail",TSRAGS
+
+"Thunderstorm with precipitation of rain, snow pellets/small hail and snow",TSRAGSSN
+
+"Thunderstorm with precipitation of rain and snow",TSRASN
+
+"Thunderstorm with precipitation of rain, snow and hail",TSRASNGR
+
+"Thunderstorm with precipitation of rain, snow and snow pellets/small hail",TSRASNGS
+
+"Thunderstorm with precipitation of snow",TSSN
+
+"Thunderstorm with precipitation of snow and hail",TSSNGR
+
+"Thunderstorm with precipitation of snow, hail and rain",TSSNGRRA
+
+"Thunderstorm with precipitation of snow and snow pellets/small hail",TSSNGS
+
+"Thunderstorm with precipitation of snow, snow pellets/small hail and rain",TSSNGSRA
+
+"Thunderstorm with precipitation of snow and rain",TSSNRA
+
+"Thunderstorm with precipitation of snow, rain and hail",TSSNRAGR
+
+"Thunderstorm with precipitation of snow, rain and snow pellets/small hail",TSSNRAGS
+
+"Thunderstorm with unidentified precipitation",TS
+
+"Volcanic ash",VA
+
+"Blowing dust in the vicinity",VCBLDU
+
+"Blowing sand in the vicinity",VCBLSA
+
+"Blowing snow in the vicinity",VCBLSN
+
+"Duststorm in the vicinity",VCDS
+
+"Funnel cloud(s) (tornado or water-spout) in the vicinity",VCFC
+
+"Fog in the vicinity",VCFG
+
+"Dust/sand whirls (dust devils) in the vicinity",VCPO
+
+"Shower(s) in the vicinity",VCSH
+
+"Sandstorm in the vicinity",VCSS
+
+"Thunderstorm in the vicinity",VCTS
+
+"Volcanic ash in the vicinity",VCVA
+
